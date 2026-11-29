@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="830pt" height="1074pt" viewBox="0.00 0.00 830.40 1074.40">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1049.2)">
+<title>TO_BE</title>
+<polygon fill="white" stroke="transparent" points="-25.2,25.2 -25.2,-1049.2 805.2,-1049.2 805.2,25.2 -25.2,25.2" />
+<text text-anchor="middle" x="390" y="-1005.6" font-family="DejaVu Sans" font-size="18.00">TO-BE: планирование в единой платформе</text>
+
+<g id="node1" class="node">
+<title>start</title>
+<ellipse fill="black" stroke="#333333" stroke-width="1.1" cx="174" cy="-990" rx="6" ry="6" />
+</g>
+
+<g id="node2" class="node">
+<title>select</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M334,-965C334,-965 14,-965 14,-965 8,-965 2,-959 2,-953 2,-953 2,-939 2,-939 2,-933 8,-927 14,-927 14,-927 334,-927 334,-927 340,-927 346,-933 346,-939 346,-939 346,-953 346,-953 346,-959 340,-965 334,-965" />
+<text text-anchor="middle" x="174" y="-949.4" font-family="DejaVu Sans" font-size="12.00">Войти; подключить / отключить источники;</text>
+<text text-anchor="middle" x="174" y="-936.4" font-family="DejaVu Sans" font-size="12.00">выбрать календари и учёт занятости (FR-01, FR-02)</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>start-&gt;select</title>
+<path fill="none" stroke="#444444" d="M174,-983.85C174,-980.88 174,-976.89 174,-972.63" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-972.35 174,-965.35 171.55,-972.35 176.45,-972.35" />
+</g>
+
+<g id="node7" class="node">
+<title>input_merge</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-908 168,-902 174,-896 180,-902 174,-908" />
+</g>
+
+<g id="edge2" class="edge">
+<title>select-&gt;input_merge</title>
+<path fill="none" stroke="#444444" d="M174,-926.94C174,-923.04 174,-918.99 174,-915.36" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-915.3 174,-908.3 171.55,-915.3 176.45,-915.3" />
+</g>
+
+<g id="node3" class="node">
+<title>collect</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M330,-731C330,-731 18,-731 18,-731 12,-731 6,-725 6,-719 6,-719 6,-705 6,-705 6,-699 12,-693 18,-693 18,-693 330,-693 330,-693 336,-693 342,-699 342,-705 342,-705 342,-719 342,-719 342,-725 336,-731 330,-731" />
+<text text-anchor="middle" x="174" y="-715.4" font-family="DejaVu Sans" font-size="12.00">Обновить внешние источники через Core;</text>
+<text text-anchor="middle" x="174" y="-702.4" font-family="DejaVu Sans" font-size="12.00">объединить с локальными данными (FR-03, FR-08)</text>
+</g>
+
+<g id="node4" class="node">
+<title>fresh</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-674 25,-644 174,-614 323,-644 174,-674" />
+<text text-anchor="middle" x="174" y="-647.4" font-family="DejaVu Sans" font-size="12.00">Источники актуальны</text>
+<text text-anchor="middle" x="174" y="-634.4" font-family="DejaVu Sans" font-size="12.00">и покрывают период?</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>collect-&gt;fresh</title>
+<path fill="none" stroke="#444444" d="M174,-692.97C174,-689.34 174,-685.41 174,-681.41" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-681.19 174,-674.19 171.55,-681.19 176.45,-681.19" />
+</g>
+
+<g id="node5" class="node">
+<title>stale</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M768,-663C768,-663 462,-663 462,-663 456,-663 450,-657 450,-651 450,-651 450,-637 450,-637 450,-631 456,-625 462,-625 462,-625 768,-625 768,-625 774,-625 780,-631 780,-637 780,-637 780,-651 780,-651 780,-657 774,-663 768,-663" />
+<text text-anchor="middle" x="615" y="-647.4" font-family="DejaVu Sans" font-size="12.00">Показать неполные/устаревшие данные.</text>
+<text text-anchor="middle" x="615" y="-634.4" font-family="DejaVu Sans" font-size="12.00">Подбор остановлен; просмотр доступен (NFR-03)</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>fresh:e-&gt;stale:w</title>
+<path fill="none" stroke="#444444" d="M323,-644C323,-644 372.5,-658 372.5,-658 372.5,-658 399.5,-658 399.5,-658 399.5,-658 425.59,-650.77 440.26,-646.7" />
+<polygon fill="#444444" stroke="#444444" points="443.91,-648.23 450,-644 442.6,-643.51 443.91,-648.23" />
+<text text-anchor="middle" x="386" y="-661" font-family="DejaVu Sans" font-size="10.00">[нет]</text>
+</g>
+
+<g id="node11" class="node">
+<title>compute</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M312,-585C312,-585 36,-585 36,-585 30,-585 24,-579 24,-573 24,-573 24,-559 24,-559 24,-553 30,-547 36,-547 36,-547 312,-547 312,-547 318,-547 324,-553 324,-559 324,-559 324,-573 324,-573 324,-579 318,-585 312,-585" />
+<text text-anchor="middle" x="174" y="-569.4" font-family="DejaVu Sans" font-size="12.00">Найти пересечения и свободные интервалы</text>
+<text text-anchor="middle" x="174" y="-556.4" font-family="DejaVu Sans" font-size="12.00">по выбранным календарям (FR-06)</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>fresh-&gt;compute</title>
+<path fill="none" stroke="#444444" d="M174,-613.83C174,-606.82 174,-599.39 174,-592.56" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-592.43 174,-585.43 171.55,-592.43 176.45,-592.43" />
+<text text-anchor="middle" x="184.5" y="-597" font-family="DejaVu Sans" font-size="10.00">[да]</text>
+</g>
+
+<g id="node6" class="node">
+<title>stale_finish</title>
+<ellipse fill="white" stroke="#333333" stroke-width="1.1" cx="615" cy="-566" rx="10" ry="10" />
+<ellipse fill="black" stroke="#333333" stroke-width="1.1" cx="615" cy="-566" rx="6" ry="6" />
+</g>
+
+<g id="edge4" class="edge">
+<title>stale-&gt;stale_finish</title>
+<path fill="none" stroke="#444444" d="M615,-624.99C615,-612.46 615,-595.87 615,-583.65" />
+<polygon fill="#444444" stroke="#444444" points="617.45,-583.34 615,-576.34 612.55,-583.34 617.45,-583.34" />
+</g>
+
+<g id="node8" class="node">
+<title>parameters</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M325.5,-877C325.5,-877 22.5,-877 22.5,-877 16.5,-877 10.5,-871 10.5,-865 10.5,-865 10.5,-851 10.5,-851 10.5,-845 16.5,-839 22.5,-839 22.5,-839 325.5,-839 325.5,-839 331.5,-839 337.5,-845 337.5,-851 337.5,-851 337.5,-865 337.5,-865 337.5,-871 331.5,-877 325.5,-877" />
+<text text-anchor="middle" x="174" y="-861.4" font-family="DejaVu Sans" font-size="12.00">Задать параметры или русскоязычный запрос;</text>
+<text text-anchor="middle" x="174" y="-848.4" font-family="DejaVu Sans" font-size="12.00">получить структурированные параметры (FR-07)</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>input_merge-&gt;parameters</title>
+<path fill="none" stroke="#444444" d="M174,-895.85C174,-892.88 174,-888.89 174,-884.63" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-884.35 174,-877.35 171.55,-884.35 176.45,-884.35" />
+</g>
+
+<g id="node9" class="node">
+<title>clear</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-820 81,-790 174,-760 267,-790 174,-820" />
+<text text-anchor="middle" x="174" y="-793.4" font-family="DejaVu Sans" font-size="12.00">Параметры</text>
+<text text-anchor="middle" x="174" y="-780.4" font-family="DejaVu Sans" font-size="12.00">однозначны?</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>parameters-&gt;clear</title>
+<path fill="none" stroke="#444444" d="M174,-838.97C174,-835.34 174,-831.41 174,-827.41" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-827.19 174,-820.19 171.55,-827.19 176.45,-827.19" />
+</g>
+
+<g id="edge10" class="edge">
+<title>clear-&gt;collect</title>
+<path fill="none" stroke="#444444" d="M174,-759.83C174,-752.82 174,-745.39 174,-738.56" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-738.43 174,-731.43 171.55,-738.43 176.45,-738.43" />
+<text text-anchor="middle" x="184.5" y="-743" font-family="DejaVu Sans" font-size="10.00">[да]</text>
+</g>
+
+<g id="node10" class="node">
+<title>clarify</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M517.5,-809C517.5,-809 330.5,-809 330.5,-809 324.5,-809 318.5,-803 318.5,-797 318.5,-797 318.5,-783 318.5,-783 318.5,-777 324.5,-771 330.5,-771 330.5,-771 517.5,-771 517.5,-771 523.5,-771 529.5,-777 529.5,-783 529.5,-783 529.5,-797 529.5,-797 529.5,-803 523.5,-809 517.5,-809" />
+<text text-anchor="middle" x="424" y="-793.4" font-family="DejaVu Sans" font-size="12.00">Уточнить дату, длительность</text>
+<text text-anchor="middle" x="424" y="-780.4" font-family="DejaVu Sans" font-size="12.00">или другие параметры (FR-07)</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>clear:e-&gt;clarify:w</title>
+<path fill="none" stroke="#444444" d="M267,-790C267,-790 278.5,-804 278.5,-804 278.5,-804 305.5,-804 305.5,-804 305.5,-804 308.55,-800.72 311.7,-797.33" />
+<polygon fill="#444444" stroke="#444444" points="315.53,-796.8 318.5,-790 311.94,-793.46 315.53,-796.8" />
+<text text-anchor="middle" x="292" y="-807" font-family="DejaVu Sans" font-size="10.00">[нет]</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>clarify:e-&gt;input_merge:e</title>
+<path fill="none" stroke="#444444" d="M531,-790C531,-790 530,-809 530,-809 530,-809 350,-877 350,-877 350,-877 220.61,-896.14 188.26,-900.93" />
+<polygon fill="#444444" stroke="#444444" points="187.57,-898.55 181,-902 188.28,-903.4 187.57,-898.55" />
+</g>
+
+<g id="node12" class="node">
+<title>available</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-528 52,-498 174,-468 296,-498 174,-528" />
+<text text-anchor="middle" x="174" y="-501.4" font-family="DejaVu Sans" font-size="12.00">Есть подходящие</text>
+<text text-anchor="middle" x="174" y="-488.4" font-family="DejaVu Sans" font-size="12.00">интервалы?</text>
+</g>
+
+<g id="edge12" class="edge">
+<title>compute-&gt;available</title>
+<path fill="none" stroke="#444444" d="M174,-546.97C174,-543.34 174,-539.41 174,-535.41" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-535.19 174,-528.19 171.55,-535.19 176.45,-535.19" />
+</g>
+
+<g id="node13" class="node">
+<title>change</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M500.5,-517C500.5,-517 359.5,-517 359.5,-517 353.5,-517 347.5,-511 347.5,-505 347.5,-505 347.5,-491 347.5,-491 347.5,-485 353.5,-479 359.5,-479 359.5,-479 500.5,-479 500.5,-479 506.5,-479 512.5,-485 512.5,-491 512.5,-491 512.5,-505 512.5,-505 512.5,-511 506.5,-517 500.5,-517" />
+<text text-anchor="middle" x="430" y="-501.4" font-family="DejaVu Sans" font-size="12.00">Изменить ограничения</text>
+<text text-anchor="middle" x="430" y="-488.4" font-family="DejaVu Sans" font-size="12.00">или период поиска</text>
+</g>
+
+<g id="edge13" class="edge">
+<title>available:e-&gt;change:w</title>
+<path fill="none" stroke="#444444" d="M296,-498C296,-498 307.5,-512 307.5,-512 307.5,-512 334.5,-512 334.5,-512 334.5,-512 337.55,-508.72 340.7,-505.33" />
+<polygon fill="#444444" stroke="#444444" points="344.53,-504.8 347.5,-498 340.94,-501.46 344.53,-504.8" />
+<text text-anchor="middle" x="321" y="-515" font-family="DejaVu Sans" font-size="10.00">[нет]</text>
+</g>
+
+<g id="node14" class="node">
+<title>proposal</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M324,-439C324,-439 24,-439 24,-439 18,-439 12,-433 12,-427 12,-427 12,-413 12,-413 12,-407 18,-401 24,-401 24,-401 324,-401 324,-401 330,-401 336,-407 336,-413 336,-413 336,-427 336,-427 336,-433 330,-439 324,-439" />
+<text text-anchor="middle" x="174" y="-423.4" font-family="DejaVu Sans" font-size="12.00">Показать предложение; выбрать локальные</text>
+<text text-anchor="middle" x="174" y="-410.4" font-family="DejaVu Sans" font-size="12.00">и внешние календари назначения (FR-04, FR-05)</text>
+</g>
+
+<g id="edge15" class="edge">
+<title>available-&gt;proposal</title>
+<path fill="none" stroke="#444444" d="M174,-467.83C174,-460.82 174,-453.39 174,-446.56" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-446.43 174,-439.43 171.55,-446.43 176.45,-446.43" />
+<text text-anchor="middle" x="184.5" y="-451" font-family="DejaVu Sans" font-size="10.00">[да]</text>
+</g>
+
+<g id="edge14" class="edge">
+<title>change:e-&gt;input_merge:e</title>
+<path fill="none" stroke="#444444" d="M514,-498C514,-498 513,-517 513,-517 513,-517 442,-537 442,-537 442,-537 344,-683 344,-683 344,-683 344,-684 344,-684 344,-684 354,-693 354,-693 354,-693 360,-751 360,-751 360,-751 542,-760 542,-760 542,-760 542,-820 542,-820 542,-820 419,-877 419,-877 419,-877 227.72,-897.09 188.12,-901.25" />
+<polygon fill="#444444" stroke="#444444" points="187.71,-898.83 181,-902 188.22,-903.71 187.71,-898.83" />
+</g>
+
+<g id="node15" class="node">
+<title>confirm</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-382 76,-352 174,-322 272,-352 174,-382" />
+<text text-anchor="middle" x="174" y="-355.4" font-family="DejaVu Sans" font-size="12.00">Пользователь</text>
+<text text-anchor="middle" x="174" y="-342.4" font-family="DejaVu Sans" font-size="12.00">подтвердил?</text>
+</g>
+
+<g id="edge16" class="edge">
+<title>proposal-&gt;confirm</title>
+<path fill="none" stroke="#444444" d="M174,-400.97C174,-397.34 174,-393.41 174,-389.41" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-389.19 174,-382.19 171.55,-389.19 176.45,-389.19" />
+</g>
+
+<g id="node16" class="node">
+<title>cancel</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M498,-370C498,-370 360,-370 360,-370 354,-370 348,-364 348,-358 348,-358 348,-346 348,-346 348,-340 354,-334 360,-334 360,-334 498,-334 498,-334 504,-334 510,-340 510,-346 510,-346 510,-358 510,-358 510,-364 504,-370 498,-370" />
+<text text-anchor="middle" x="429" y="-348.9" font-family="DejaVu Sans" font-size="12.00">Завершить без записи</text>
+</g>
+
+<g id="edge17" class="edge">
+<title>confirm:e-&gt;cancel:w</title>
+<path fill="none" stroke="#444444" d="M272,-352C272,-352 296.5,-366 296.5,-366 296.5,-366 323.5,-366 323.5,-366 323.5,-366 332.14,-361.06 339.15,-357.05" />
+<polygon fill="#444444" stroke="#444444" points="343.14,-357.6 348,-352 340.71,-353.35 343.14,-357.6" />
+<text text-anchor="middle" x="310" y="-369" font-family="DejaVu Sans" font-size="10.00">[нет]</text>
+</g>
+
+<g id="node18" class="node">
+<title>recheck</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M313.5,-293C313.5,-293 34.5,-293 34.5,-293 28.5,-293 22.5,-287 22.5,-281 22.5,-281 22.5,-267 22.5,-267 22.5,-261 28.5,-255 34.5,-255 34.5,-255 313.5,-255 313.5,-255 319.5,-255 325.5,-261 325.5,-267 325.5,-267 325.5,-281 325.5,-281 325.5,-287 319.5,-293 313.5,-293" />
+<text text-anchor="middle" x="174" y="-277.4" font-family="DejaVu Sans" font-size="12.00">Повторно проверить доступ, read_only</text>
+<text text-anchor="middle" x="174" y="-264.4" font-family="DejaVu Sans" font-size="12.00">и известную занятость (FR-01, FR-04, NFR-02)</text>
+</g>
+
+<g id="edge19" class="edge">
+<title>confirm-&gt;recheck</title>
+<path fill="none" stroke="#444444" d="M174,-321.83C174,-314.82 174,-307.39 174,-300.56" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-300.43 174,-293.43 171.55,-300.43 176.45,-300.43" />
+<text text-anchor="middle" x="184.5" y="-305" font-family="DejaVu Sans" font-size="10.00">[да]</text>
+</g>
+
+<g id="node17" class="node">
+<title>cancel_finish</title>
+<ellipse fill="white" stroke="#333333" stroke-width="1.1" cx="429" cy="-274" rx="10" ry="10" />
+<ellipse fill="black" stroke="#333333" stroke-width="1.1" cx="429" cy="-274" rx="6" ry="6" />
+</g>
+
+<g id="edge18" class="edge">
+<title>cancel-&gt;cancel_finish</title>
+<path fill="none" stroke="#444444" d="M429,-333.75C429,-320.99 429,-303.71 429,-291.2" />
+<polygon fill="#444444" stroke="#444444" points="431.45,-291.11 429,-284.11 426.55,-291.11 431.45,-291.11" />
+</g>
+
+<g id="node19" class="node">
+<title>valid</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.1" points="174,-236 78,-206 174,-176 270,-206 174,-236" />
+<text text-anchor="middle" x="174" y="-209.4" font-family="DejaVu Sans" font-size="12.00">Условия</text>
+<text text-anchor="middle" x="174" y="-196.4" font-family="DejaVu Sans" font-size="12.00">сохранились?</text>
+</g>
+
+<g id="edge20" class="edge">
+<title>recheck-&gt;valid</title>
+<path fill="none" stroke="#444444" d="M174,-254.97C174,-251.34 174,-247.41 174,-243.41" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-243.19 174,-236.19 171.55,-243.19 176.45,-243.19" />
+</g>
+
+<g id="node20" class="node">
+<title>refresh</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M514,-225C514,-225 334,-225 334,-225 328,-225 322,-219 322,-213 322,-213 322,-199 322,-199 322,-193 328,-187 334,-187 334,-187 514,-187 514,-187 520,-187 526,-193 526,-199 526,-199 526,-213 526,-213 526,-219 520,-225 514,-225" />
+<text text-anchor="middle" x="424" y="-209.4" font-family="DejaVu Sans" font-size="12.00">Обновить исходные условия;</text>
+<text text-anchor="middle" x="424" y="-196.4" font-family="DejaVu Sans" font-size="12.00">повторить подбор</text>
+</g>
+
+<g id="edge21" class="edge">
+<title>valid:e-&gt;refresh:w</title>
+<path fill="none" stroke="#444444" d="M270,-206C270,-206 282.5,-220 282.5,-220 282.5,-220 309.5,-220 309.5,-220 309.5,-220 312.25,-216.92 315.16,-213.66" />
+<polygon fill="#444444" stroke="#444444" points="319.17,-212.85 322,-206 315.51,-209.59 319.17,-212.85" />
+<text text-anchor="middle" x="296" y="-223" font-family="DejaVu Sans" font-size="10.00">[нет]</text>
+</g>
+
+<g id="node21" class="node">
+<title>execute</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.6" d="M336,-147C336,-147 12,-147 12,-147 6,-147 0,-141 0,-135 0,-135 0,-108 0,-108 0,-102 6,-96 12,-96 12,-96 336,-96 336,-96 342,-96 348,-102 348,-108 348,-108 348,-135 348,-135 348,-141 342,-147 336,-147" />
+<text text-anchor="middle" x="174" y="-131.4" font-family="DejaVu Sans" font-size="12.00">Выполнить команду создания: отдельно</text>
+<text text-anchor="middle" x="174" y="-118.4" font-family="DejaVu Sans" font-size="12.00">по календарям, с результатами и аудитом</text>
+<text text-anchor="middle" x="174" y="-105.4" font-family="DejaVu Sans" font-size="12.00">(см. диаграмму последовательности; FR-05, NFR-05)</text>
+</g>
+
+<g id="edge23" class="edge">
+<title>valid-&gt;execute</title>
+<path fill="none" stroke="#444444" d="M174,-175.68C174,-168.81 174,-161.46 174,-154.48" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-154.09 174,-147.09 171.55,-154.09 176.45,-154.09" />
+<text text-anchor="middle" x="184.5" y="-159" font-family="DejaVu Sans" font-size="10.00">[да]</text>
+</g>
+
+<g id="edge22" class="edge">
+<title>refresh:e-&gt;input_merge:e</title>
+<path fill="none" stroke="#444444" d="M527,-206C527,-206 526,-225 526,-225 526,-225 406,-255 406,-255 406,-255 335,-322 335,-322 335,-322 335,-382 335,-382 335,-382 525,-468 525,-468 525,-468 525,-528 525,-528 525,-528 437,-614 437,-614 437,-614 437,-674 437,-674 437,-674 561,-760 561,-760 561,-760 561,-820 561,-820 561,-820 478,-877 478,-877 478,-877 233.02,-897.62 188.05,-901.41" />
+<polygon fill="#444444" stroke="#444444" points="187.77,-898.97 181,-902 188.18,-903.85 187.77,-898.97" />
+</g>
+
+<g id="node22" class="node">
+<title>result</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.1" d="M299,-77C299,-77 49,-77 49,-77 43,-77 37,-71 37,-65 37,-65 37,-51 37,-51 37,-45 43,-39 49,-39 49,-39 299,-39 299,-39 305,-39 311,-45 311,-51 311,-51 311,-65 311,-65 311,-71 305,-77 299,-77" />
+<text text-anchor="middle" x="174" y="-61.4" font-family="DejaVu Sans" font-size="12.00">Показать успех, отказ или неизвестный</text>
+<text text-anchor="middle" x="174" y="-48.4" font-family="DejaVu Sans" font-size="12.00">результат для каждого календаря</text>
+</g>
+
+<g id="edge24" class="edge">
+<title>execute-&gt;result</title>
+<path fill="none" stroke="#444444" d="M174,-95.84C174,-92.01 174,-88.05 174,-84.21" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-84.04 174,-77.04 171.55,-84.04 176.45,-84.04" />
+</g>
+
+<g id="node23" class="node">
+<title>finish</title>
+<ellipse fill="white" stroke="#333333" stroke-width="1.1" cx="174" cy="-10" rx="10" ry="10" />
+<ellipse fill="black" stroke="#333333" stroke-width="1.1" cx="174" cy="-10" rx="6" ry="6" />
+</g>
+
+<g id="edge25" class="edge">
+<title>result-&gt;finish</title>
+<path fill="none" stroke="#444444" d="M174,-38.82C174,-35 174,-31 174,-27.26" />
+<polygon fill="#444444" stroke="#444444" points="176.45,-27.09 174,-20.09 171.55,-27.09 176.45,-27.09" />
+</g>
+</g>
+</svg>

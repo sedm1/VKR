@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="467pt" height="801pt" viewBox="0.00 0.00 466.90 801.40">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 776.2)">
+<title>AS_IS</title>
+<polygon fill="white" stroke="transparent" points="-25.2,25.2 -25.2,-776.2 441.7,-776.2 441.7,25.2 -25.2,25.2" />
+<text text-anchor="middle" x="208.25" y="-732.6" font-family="DejaVu Sans" font-size="18.00">AS-IS: планирование без агрегатора</text>
+
+<g id="node1" class="node">
+<title>start</title>
+<ellipse fill="black" stroke="#333333" stroke-width="1.15" cx="136.5" cy="-717" rx="6" ry="6" />
+</g>
+
+<g id="node2" class="node">
+<title>params</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M243.5,-690C243.5,-690 29.5,-690 29.5,-690 23.5,-690 17.5,-684 17.5,-678 17.5,-678 17.5,-656 17.5,-656 17.5,-650 23.5,-644 29.5,-644 29.5,-644 243.5,-644 243.5,-644 249.5,-644 255.5,-650 255.5,-656 255.5,-656 255.5,-678 255.5,-678 255.5,-684 249.5,-690 243.5,-690" />
+<text text-anchor="middle" x="136.5" y="-670.6" font-family="DejaVu Sans" font-size="13.00">Задать длительность события</text>
+<text text-anchor="middle" x="136.5" y="-656.6" font-family="DejaVu Sans" font-size="13.00">и желаемый период</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>start-&gt;params</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-710.86C136.5,-707.4 136.5,-702.53 136.5,-697.31" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-697.07 136.5,-690.07 134.05,-697.07 138.95,-697.07" />
+</g>
+
+<g id="node3" class="node">
+<title>open</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M215.5,-623C215.5,-623 57.5,-623 57.5,-623 51.5,-623 45.5,-617 45.5,-611 45.5,-611 45.5,-589 45.5,-589 45.5,-583 51.5,-577 57.5,-577 57.5,-577 215.5,-577 215.5,-577 221.5,-577 227.5,-583 227.5,-589 227.5,-589 227.5,-611 227.5,-611 227.5,-617 221.5,-623 215.5,-623" />
+<text text-anchor="middle" x="136.5" y="-603.6" font-family="DejaVu Sans" font-size="13.00">По очереди открыть</text>
+<text text-anchor="middle" x="136.5" y="-589.6" font-family="DejaVu Sans" font-size="13.00">календарные сервисы</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>params-&gt;open</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-643.99C136.5,-639.64 136.5,-635.01 136.5,-630.46" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-630.43 136.5,-623.43 134.05,-630.43 138.95,-630.43" />
+</g>
+
+<g id="node4" class="node">
+<title>compare</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M213,-556C213,-556 60,-556 60,-556 54,-556 48,-550 48,-544 48,-544 48,-522 48,-522 48,-516 54,-510 60,-510 60,-510 213,-510 213,-510 219,-510 225,-516 225,-522 225,-522 225,-544 225,-544 225,-550 219,-556 213,-556" />
+<text text-anchor="middle" x="136.5" y="-536.6" font-family="DejaVu Sans" font-size="13.00">Вручную сопоставить</text>
+<text text-anchor="middle" x="136.5" y="-522.6" font-family="DejaVu Sans" font-size="13.00">время и занятость</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>open-&gt;compare</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-576.99C136.5,-572.64 136.5,-568.01 136.5,-563.46" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-563.43 136.5,-556.43 134.05,-563.43 138.95,-563.43" />
+</g>
+
+<g id="node5" class="node">
+<title>choose_merge</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.15" points="136.5,-489 130,-482.5 136.5,-476 143,-482.5 136.5,-489" />
+</g>
+
+<g id="edge4" class="edge">
+<title>compare-&gt;choose_merge</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-509.74C136.5,-505.12 136.5,-500.41 136.5,-496.28" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-496.22 136.5,-489.22 134.05,-496.22 138.95,-496.22" />
+</g>
+
+<g id="node6" class="node">
+<title>choose</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M210,-455C210,-455 63,-455 63,-455 57,-455 51,-449 51,-443 51,-443 51,-421 51,-421 51,-415 57,-409 63,-409 63,-409 210,-409 210,-409 216,-409 222,-415 222,-421 222,-421 222,-443 222,-443 222,-449 216,-455 210,-455" />
+<text text-anchor="middle" x="136.5" y="-435.6" font-family="DejaVu Sans" font-size="13.00">Вручную подобрать</text>
+<text text-anchor="middle" x="136.5" y="-421.6" font-family="DejaVu Sans" font-size="13.00">временной интервал</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>choose_merge-&gt;choose</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-475.94C136.5,-472.45 136.5,-467.65 136.5,-462.52" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-462.41 136.5,-455.41 134.05,-462.41 138.95,-462.41" />
+</g>
+
+<g id="node7" class="node">
+<title>free</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.15" points="136.5,-388 51.5,-354 136.5,-320 221.5,-354 136.5,-388" />
+<text text-anchor="middle" x="136.5" y="-357.6" font-family="DejaVu Sans" font-size="13.00">Интервал</text>
+<text text-anchor="middle" x="136.5" y="-343.6" font-family="DejaVu Sans" font-size="13.00">свободен?</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>choose-&gt;free</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-408.61C136.5,-404.41 136.5,-399.91 136.5,-395.36" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-395.22 136.5,-388.22 134.05,-395.22 138.95,-395.22" />
+</g>
+
+<g id="edge7" class="edge">
+<title>free:w-&gt;choose_merge:w</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M50.5,-354C50.5,-354 51.5,-388 51.5,-388 51.5,-388 158.5,-398 158.5,-398 158.5,-398 236.5,-409 236.5,-409 236.5,-409 236.5,-455 236.5,-455 236.5,-455 157.48,-470.51 134.62,-479" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="133.36,-476.9 128.5,-482.5 135.79,-481.15 133.36,-476.9" />
+<text text-anchor="middle" x="252" y="-429.2" font-family="DejaVu Sans" font-size="11.00">[нет]</text>
+</g>
+
+<g id="node8" class="node">
+<title>input_merge</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.15" points="136.5,-288 130,-281.5 136.5,-275 143,-281.5 136.5,-288" />
+</g>
+
+<g id="edge8" class="edge">
+<title>free-&gt;input_merge</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-319.81C136.5,-311.19 136.5,-302.4 136.5,-295.52" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-295.44 136.5,-288.44 134.05,-295.44 138.95,-295.44" />
+<text text-anchor="middle" x="148.5" y="-301.2" font-family="DejaVu Sans" font-size="11.00">[да]</text>
+</g>
+
+<g id="node9" class="node">
+<title>input</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M261,-254C261,-254 12,-254 12,-254 6,-254 0,-248 0,-242 0,-242 0,-220 0,-220 0,-214 6,-208 12,-208 12,-208 261,-208 261,-208 267,-208 273,-214 273,-220 273,-220 273,-242 273,-242 273,-248 267,-254 261,-254" />
+<text text-anchor="middle" x="136.5" y="-234.6" font-family="DejaVu Sans" font-size="13.00">Ввести событие</text>
+<text text-anchor="middle" x="136.5" y="-220.6" font-family="DejaVu Sans" font-size="13.00">в очередной выбранный календарь</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>input_merge-&gt;input</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-274.94C136.5,-271.45 136.5,-266.65 136.5,-261.52" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-261.41 136.5,-254.41 134.05,-261.41 138.95,-261.41" />
+</g>
+
+<g id="node10" class="node">
+<title>more</title>
+<polygon fill="white" stroke="#333333" stroke-width="1.15" points="136.5,-187 8.5,-153 136.5,-119 264.5,-153 136.5,-187" />
+<text text-anchor="middle" x="136.5" y="-156.6" font-family="DejaVu Sans" font-size="13.00">Есть следующий</text>
+<text text-anchor="middle" x="136.5" y="-142.6" font-family="DejaVu Sans" font-size="13.00">календарь?</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>input-&gt;more</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-207.61C136.5,-203.41 136.5,-198.91 136.5,-194.36" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-194.22 136.5,-187.22 134.05,-194.22 138.95,-194.22" />
+</g>
+
+<g id="edge11" class="edge">
+<title>more:e-&gt;input_merge:e</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M265.5,-153C265.5,-153 287.5,-208 287.5,-208 287.5,-208 287.5,-254 287.5,-254 287.5,-254 179.96,-274.68 151.4,-280.17" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="150.91,-277.77 144.5,-281.5 151.84,-282.58 150.91,-277.77" />
+<text text-anchor="middle" x="352" y="-228.2" font-family="DejaVu Sans" font-size="11.00">[да] / повторить ввод</text>
+</g>
+
+<g id="node11" class="node">
+<title>verify</title>
+<path fill="#f6f6f6" stroke="#333333" stroke-width="1.15" d="M210,-87C210,-87 63,-87 63,-87 57,-87 51,-81 51,-75 51,-75 51,-53 51,-53 51,-47 57,-41 63,-41 63,-41 210,-41 210,-41 216,-41 222,-47 222,-53 222,-53 222,-75 222,-75 222,-81 216,-87 210,-87" />
+<text text-anchor="middle" x="136.5" y="-67.6" font-family="DejaVu Sans" font-size="13.00">Отдельно проверить</text>
+<text text-anchor="middle" x="136.5" y="-53.6" font-family="DejaVu Sans" font-size="13.00">созданные записи</text>
+</g>
+
+<g id="edge12" class="edge">
+<title>more-&gt;verify</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-118.61C136.5,-110.71 136.5,-102.33 136.5,-94.6" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-94.14 136.5,-87.14 134.05,-94.14 138.95,-94.14" />
+<text text-anchor="middle" x="152" y="-100.2" font-family="DejaVu Sans" font-size="11.00">[нет]</text>
+</g>
+
+<g id="node12" class="node">
+<title>finish</title>
+<ellipse fill="white" stroke="#333333" stroke-width="1.15" cx="136.5" cy="-10" rx="10" ry="10" />
+<ellipse fill="black" stroke="#333333" stroke-width="1.15" cx="136.5" cy="-10" rx="6" ry="6" />
+</g>
+
+<g id="edge13" class="edge">
+<title>verify-&gt;finish</title>
+<path fill="none" stroke="#444444" stroke-width="1.05" d="M136.5,-40.95C136.5,-36.38 136.5,-31.65 136.5,-27.33" />
+<polygon fill="#444444" stroke="#444444" stroke-width="1.05" points="138.95,-27.13 136.5,-20.13 134.05,-27.13 138.95,-27.13" />
+</g>
+</g>
+</svg>

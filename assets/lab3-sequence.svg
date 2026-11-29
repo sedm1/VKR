@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="1620" viewBox="0 0 1410 1620">
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker><marker id="return" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M1,0 L9,4.5 L1,9" fill="none" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect width="1410" height="1620" fill="white"/>
+<text x="705.0" y="33" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="705.0" dy="0">Выполнение команды изменения расписания</tspan>
+</text>
+<text x="705.0" y="57" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">
+<tspan x="705.0" dy="0">UML-диаграмма последовательности · FR-01, FR-04, FR-05, FR-07; NFR-02, NFR-03, NFR-05</tspan>
+</text>
+<rect x="15" y="79" width="210" height="58" fill="#f3f3f3" stroke="#444" stroke-width="1.2" rx="0"/>
+<text x="120" y="113" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="120" dy="0">Пользователь / Web</tspan>
+</text>
+<line x1="120" y1="137" x2="120" y2="1515" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="300" y="79" width="210" height="58" fill="#f3f3f3" stroke="#444" stroke-width="1.2" rx="0"/>
+<text x="405" y="104" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="405" dy="0">Backend</tspan>
+<tspan x="405" dy="20">API и сервисы</tspan>
+</text>
+<line x1="405" y1="137" x2="405" y2="1515" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="580" y="79" width="210" height="58" fill="#f3f3f3" stroke="#444" stroke-width="1.2" rx="0"/>
+<text x="685" y="113" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="685" dy="0">MySQL</tspan>
+</text>
+<line x1="685" y1="137" x2="685" y2="1515" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="860" y="79" width="210" height="58" fill="#f3f3f3" stroke="#444" stroke-width="1.2" rx="0"/>
+<text x="965" y="113" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="965" dy="0">Core + адаптер</tspan>
+</text>
+<line x1="965" y1="137" x2="965" y2="1515" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="1135" y="79" width="210" height="58" fill="#f3f3f3" stroke="#444" stroke-width="1.2" rx="0"/>
+<text x="1240" y="113" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">
+<tspan x="1240" dy="0">Внешний календарь</tspan>
+</text>
+<line x1="1240" y1="137" x2="1240" y2="1515" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="398" y="180" width="14" height="1315" fill="#ededed" stroke="#777" stroke-width="1.2" rx="0"/>
+<line x1="120" y1="190" x2="398" y2="190" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="161.0" y="151" width="196.00000000000003" height="39" fill="white"/>
+<text x="259.0" y="163" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="259.0" dy="0">POST: JWT, operation_key,</tspan>
+<tspan x="259.0" dy="18">подтверждённые параметры</tspan>
+</text>
+<path d="M440,211 H1290 L1305,226 V291 H440 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1290,211 V226 H1305" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="454" y="234" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="454" dy="0">Параметры включают action. create: одно/несколько назначений; update/delete: одно событие.</tspan>
+<tspan x="454" dy="18">Проверить владельца, read_only, capabilities; для update/delete — expected_updated_at.</tspan>
+<tspan x="454" dy="18">При нарушении условий — отказ без Core. Предложение уже подтверждено пользователем.</tspan>
+</text>
+<line x1="412" y1="337" x2="685" y2="337" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="454.14" y="298" width="188.72000000000003" height="39" fill="white"/>
+<text x="548.5" y="310" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">Найти операцию по</tspan>
+<tspan x="548.5" dy="18">(user_id, operation_key)</tspan>
+</text>
+<line x1="685" y1="365" x2="412" y2="365" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="428.65999999999997" y="344" width="239.68000000000004" height="21" fill="white"/>
+<text x="548.5" y="356" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">Состояние операции / не найдена</tspan>
+</text>
+<path d="M440,385 H1290 L1305,400 V465 H440 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1290,385 V400 H1305" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="454" y="408" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="454" dy="0">Повтор + тот же request_hash → вернуть сохранённое состояние без новой записи.</tspan>
+<tspan x="454" dy="18">Тот же operation_key + другой request_hash → конфликт.</tspan>
+<tspan x="454" dy="18">Уникальный индекс защищает от одновременного создания одинакового запроса.</tspan>
+</text>
+<rect x="312" y="475" width="1065" height="973" fill="none" stroke="#555" stroke-width="1.2" rx="0"/>
+<path d="M312,475 H380 V492 L368,504 H312 Z" fill="#ededed" stroke="#555" stroke-width="1.1"/>
+<text x="324" y="495" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="324" dy="0">opt</tspan>
+</text>
+<text x="393" y="496" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="393" dy="0">[новый допустимый запрос]</tspan>
+</text>
+<line x1="412" y1="550" x2="685" y2="550" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="403.17999999999995" y="511" width="290.64000000000004" height="39" fill="white"/>
+<text x="548.5" y="523" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">BEGIN: operations + operation_targets;</tspan>
+<tspan x="548.5" dy="18">request_hash и параметры операции</tspan>
+</text>
+<line x1="685" y1="590" x2="412" y2="590" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="519.66" y="569" width="57.68000000000001" height="21" fill="white"/>
+<text x="548.5" y="581" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">COMMIT</tspan>
+</text>
+<path d="M735,540 H1310 L1325,555 V594 H735 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1310,540 V555 H1325" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="749" y="563" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="749" dy="0">Транзакция закрыта до сетевых вызовов.</tspan>
+<tspan x="749" dy="18">Секреты источников не возвращаются в Web.</tspan>
+</text>
+<rect x="332" y="610" width="1025" height="796" fill="none" stroke="#555" stroke-width="1.2" rx="0"/>
+<path d="M332,610 H400 V627 L388,639 H332 Z" fill="#ededed" stroke="#555" stroke-width="1.1"/>
+<text x="344" y="630" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="344" dy="0">loop</tspan>
+</text>
+<text x="413" y="631" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="413" dy="0">[для каждого выбранного календаря]</tspan>
+</text>
+<line x1="412" y1="683" x2="685" y2="683" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="432.29999999999995" y="644" width="232.40000000000003" height="39" fill="white"/>
+<text x="548.5" y="656" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">Атомарно pending → processing;</tspan>
+<tspan x="548.5" dy="18">перепроверить права</tspan>
+</text>
+<path d="M735,650 H1310 L1325,665 V703 H735 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1310,650 V665 H1325" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="749" y="673" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="749" dy="0">При утрате доступа — failed без вызова Core.</tspan>
+<tspan x="749" dy="18">Уже обработанную цель повторно не отправлять.</tspan>
+</text>
+<rect x="350" y="710" width="989" height="557" fill="none" stroke="#555" stroke-width="1.2" rx="0"/>
+<path d="M350,710 H418 V727 L406,739 H350 Z" fill="#ededed" stroke="#555" stroke-width="1.1"/>
+<text x="362" y="730" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="362" dy="0">alt</tspan>
+</text>
+<text x="431" y="731" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="431" dy="0">[локальный календарь]</tspan>
+</text>
+<line x1="412" y1="783" x2="685" y2="783" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="425.02" y="744" width="246.96000000000004" height="39" fill="white"/>
+<text x="548.5" y="756" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">INSERT / UPDATE / DELETE events;</tspan>
+<tspan x="548.5" dy="18">результат success</tspan>
+</text>
+<line x1="350" y1="795" x2="1339" y2="795" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="368" y="818" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="368" dy="0">[внешний календарь]</tspan>
+</text>
+<line x1="412" y1="861" x2="965" y2="861" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="556.06" y="839" width="264.88" height="22" fill="white"/>
+<text x="688.5" y="852" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="688.5" dy="0">execute(action, calendar, event)</tspan>
+</text>
+<rect x="958" y="862" width="14" height="374" fill="#f0f0f0" stroke="#777" stroke-width="1.2" rx="0"/>
+<line x1="972" y1="906" x2="1240" y2="906" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="1011.64" y="885" width="188.72000000000003" height="21" fill="white"/>
+<text x="1106.0" y="897" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="1106.0" dy="0">create / update / delete</tspan>
+</text>
+<rect x="374" y="927" width="940" height="320" fill="none" stroke="#555" stroke-width="1.2" rx="0"/>
+<path d="M374,927 H442 V944 L430,956 H374 Z" fill="#ededed" stroke="#555" stroke-width="1.1"/>
+<text x="386" y="947" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="386" dy="0">alt</tspan>
+</text>
+<text x="455" y="948" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="455" dy="0">[успех]</tspan>
+</text>
+<line x1="1240" y1="977" x2="972" y2="977" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="1015.28" y="956" width="181.44000000000003" height="21" fill="white"/>
+<text x="1106.0" y="968" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="1106.0" dy="0">Результат / external_id</tspan>
+</text>
+<line x1="958" y1="1018" x2="412" y2="1018" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="619.2" y="996" width="131.60000000000002" height="22" fill="white"/>
+<text x="685.0" y="1009" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="685.0" dy="0">success(result)</tspan>
+</text>
+<line x1="374" y1="1039" x2="1314" y2="1039" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="391" y="1060" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="391" dy="0">[явный отказ]</tspan>
+</text>
+<line x1="1240" y1="1097" x2="972" y2="1097" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="1062.6" y="1076" width="86.80000000000001" height="21" fill="white"/>
+<text x="1106.0" y="1088" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="1106.0" dy="0">Код ошибки</tspan>
+</text>
+<line x1="958" y1="1134" x2="412" y2="1134" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="627.04" y="1112" width="115.92000000000002" height="22" fill="white"/>
+<text x="685.0" y="1125" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="685.0" dy="0">failed(error)</tspan>
+</text>
+<line x1="374" y1="1153" x2="1314" y2="1153" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="391" y="1176" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">
+<tspan x="391" dy="0">[тайм-аут после отправки]</tspan>
+</text>
+<line x1="958" y1="1222" x2="412" y2="1222" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="580.0" y="1200" width="210.00000000000003" height="22" fill="white"/>
+<text x="685.0" y="1213" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="685.0" dy="0">unknown: ответ не получен</tspan>
+</text>
+<line x1="412" y1="1310" x2="685" y2="1310" stroke="#444" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="454.14" y="1271" width="188.72000000000003" height="39" fill="white"/>
+<text x="548.5" y="1283" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">Сохранить результат цели</tspan>
+<tspan x="548.5" dy="18">и запись audit</tspan>
+</text>
+<line x1="685" y1="1351" x2="412" y2="1351" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="475.98" y="1330" width="145.04000000000002" height="21" fill="white"/>
+<text x="548.5" y="1342" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="548.5" dy="0">Результат сохранён</tspan>
+</text>
+<path d="M735,1291 H1310 L1325,1306 V1366 H735 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1310,1291 V1306 H1325" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="749" y="1314" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="749" dy="0">unknown не означает отказ: запись могла состояться.</tspan>
+<tspan x="749" dy="18">Перед повтором нужна сверка с источником;</tspan>
+<tspan x="749" dy="18">если сверка невозможна — проверка пользователем.</tspan>
+</text>
+<line x1="398" y1="1490" x2="120" y2="1490" stroke="#444" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<rect x="135.51999999999998" y="1451" width="246.96000000000004" height="39" fill="white"/>
+<text x="259.0" y="1463" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">
+<tspan x="259.0" dy="0">Результаты по каждому календарю:</tspan>
+<tspan x="259.0" dy="18">success / failed / unknown</tspan>
+</text>
+<path d="M310,1530 H1361 L1376,1545 V1588 H310 Z" fill="#f6f6f6" stroke="#777" stroke-width="1.1"/>
+<path d="M1361,1530 V1545 H1376" fill="none" stroke="#777" stroke-width="1.1"/>
+<text x="324" y="1553" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#222">
+<tspan x="324" dy="0">Результаты отдельных календарей независимы. Общей транзакции с внешними сервисами нет.</tspan>
+<tspan x="324" dy="19">Частичный успех показывается пользователю; автоматический откат изменений не предполагается.</tspan>
+</text>
+</svg>
